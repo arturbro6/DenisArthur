@@ -1,0 +1,64 @@
+<Page x:Class="MathMenu.pages.ElementarySolve"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="ElementarySolve">
+    <Grid Background="LightGray">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="310"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Button Grid.Row="0" Grid.Column="0" Height="24" Width="70" Content="назад"
+                HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,20,0,0" Click="BackButt_Click"/>
+        <Label x:Name="TitleLabel" Grid.Row="0" Grid.Column="1" FontSize="26"
+               HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        <StackPanel Grid.Row="1" Grid.RowSpan="2" Grid.Column="0" Margin="20,0,10,20" KeyDown="Inputs_KeyDown">
+            <Label Content="метод вычисления" Padding="0" FontSize="12"/>
+            <ComboBox x:Name="MethodBox" Height="28" SelectionChanged="MethodBox_SelectionChanged">
+                <ComboBoxItem Content="eˣ — метод Чебышёва"/>
+                <ComboBoxItem Content="sin(x) — метод Чебышёва"/>
+                <ComboBoxItem Content="√x — метод итераций"/>
+                <ComboBoxItem Content="1/√x — метод итераций"/>
+            </ComboBox>
+            <Label Content="контрольный пример" Padding="0" FontSize="12" Margin="0,8,0,0"/>
+            <ComboBox x:Name="ExampleBox" Height="28" SelectionChanged="ExampleBox_SelectionChanged"/>
+            <Label Content="аргумент x:" Padding="0" FontSize="12" Margin="0,8,0,0"/>
+            <TextBox x:Name="XBox" Height="26"/>
+            <Label x:Name="YLabel" Content="начальное приближение y₀:" Padding="0" FontSize="12" Margin="0,8,0,0"/>
+            <TextBox x:Name="YBox" Height="26"/>
+            <Label Content="точность ε:" Padding="0" FontSize="12" Margin="0,8,0,0"/>
+            <TextBox x:Name="EpsBox" Height="26"/>
+            <Label x:Name="MaxLabel" Content="максимум итераций:" Padding="0" FontSize="12" Margin="0,8,0,0"/>
+            <TextBox x:Name="MaxBox" Height="26" Text="100"/>
+            <Button Content="вычислить" Height="32" Margin="0,16,0,0" Click="CalcButt_Click"/>
+            <TextBlock x:Name="FormulaLabel" TextWrapping="Wrap" FontSize="13" Margin="0,12,0,0"/>
+        </StackPanel>
+        <Border Grid.Row="1" Grid.Column="1" Margin="0,0,20,10" Padding="12" Background="White"
+                BorderBrush="#FFA8A8A8" BorderThickness="1">
+            <StackPanel>
+                <Label x:Name="ResultLabel" Content="y = —" FontSize="20" Padding="0"/>
+                <TextBlock x:Name="InfoLabel" FontSize="13" Foreground="#FF4A4A4A" TextWrapping="Wrap"/>
+                <TextBlock x:Name="StatusLabel" FontSize="13" Margin="0,6,0,0" TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+        <DataGrid x:Name="ResultsGrid" Grid.Row="2" Grid.Column="1" Margin="0,0,20,20"
+                  AutoGenerateColumns="True" IsReadOnly="True" CanUserAddRows="False"
+                  CanUserDeleteRows="False" HeadersVisibility="Column" GridLinesVisibility="Horizontal"
+                  Background="White" RowBackground="White" AlternatingRowBackground="#FFF2F2F2"
+                  FontSize="12" ColumnWidth="auto" RowHeight="22">
+            <DataGrid.ColumnHeaderStyle>
+                <Style TargetType="DataGridColumnHeader">
+                    <Setter Property="Background" Value="#FFE8E8E8"/>
+                    <Setter Property="BorderBrush" Value="#FFC0C0C0"/>
+                    <Setter Property="BorderThickness" Value="0,0,1,1"/>
+                    <Setter Property="Padding" Value="6,3"/>
+                    <Setter Property="FontWeight" Value="SemiBold"/>
+                </Style>
+            </DataGrid.ColumnHeaderStyle>
+        </DataGrid>
+    </Grid>
+</Page>
