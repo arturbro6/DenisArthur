@@ -15,6 +15,7 @@
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
             <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
             <RowDefinition/>
         </Grid.RowDefinitions>
         <Grid.ColumnDefinitions>
@@ -48,6 +49,7 @@
                 Height="40"
                 Width="170"
                 Click="SlaeGauss_Click" />
+            <Button x:Name="ElementaryButton" Margin="10,10,10,10" Content="Элементарные функции" Height="40" Width="170" Click="ElementaryButton_Click" />
         </StackPanel>
 
         <StackPanel x:Name="DigitPanel" Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="2"
@@ -97,7 +99,18 @@
             </ComboBox>
         </StackPanel>
 
-        <Label Grid.Row="5" Grid.ColumnSpan="4" x:Name="HintLabel"
+        <StackPanel x:Name="ElementaryPanel" Grid.Row="5" Grid.Column="1" Grid.ColumnSpan="2"
+                    HorizontalAlignment="Center" Margin="0,5,0,10" Visibility="Collapsed">
+            <Label Content="выберите метод вычисления" HorizontalAlignment="Center"/>
+            <ComboBox x:Name="ElementaryMethodBox" Height="32" Width="300" SelectionChanged="ElementaryMethodBox_SelectionChanged">
+                <ComboBoxItem Content="— не выбрано —"/>
+                <ComboBoxItem Content="eˣ — метод Чебышёва"/>
+                <ComboBoxItem Content="sin(x) — метод Чебышёва"/>
+                <ComboBoxItem Content="√x — метод итераций"/>
+                <ComboBoxItem Content="1/√x — метод итераций"/>
+            </ComboBox>
+        </StackPanel>
+        <Label Grid.Row="6" Grid.ColumnSpan="4" x:Name="HintLabel"
                Content="выберите пункт меню, затем способ вычисления"
                HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,20"
                Foreground="#FF5A5A5A" FontSize="13" />
