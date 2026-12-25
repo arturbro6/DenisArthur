@@ -107,6 +107,10 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="pages\ElementarySolve.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="pages\NonlinearSolve.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
@@ -116,6 +120,7 @@
     <Compile Include="controls\GridBinder.cs" />
     <Compile Include="controls\PlotCanvas.cs" />
     <Compile Include="controls\PlotHelper.cs" />
+    <Compile Include="core\Elementary.cs" />
     <Compile Include="core\Integration.cs" />
     <Compile Include="core\Nonlinear.cs" />
     <Compile Include="core\Ode.cs" />
@@ -127,6 +132,9 @@
     </Compile>
     <Compile Include="pages\OdeSolve.xaml.cs">
       <DependentUpon>OdeSolve.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="pages\ElementarySolve.xaml.cs">
+      <DependentUpon>ElementarySolve.xaml</DependentUpon>
     </Compile>
     <Compile Include="pages\NonlinearSolve.xaml.cs">
       <DependentUpon>NonlinearSolve.xaml</DependentUpon>
