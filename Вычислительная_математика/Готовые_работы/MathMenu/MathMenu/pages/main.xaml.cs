@@ -24,6 +24,7 @@ namespace MathMenu.pages
 
         private void DigitInteg_Click(object sender, RoutedEventArgs e)
         {
+            ElementaryPanel.Visibility = Visibility.Collapsed;
             OdePanel.Visibility = Visibility.Collapsed;
             NonlinearPanel.Visibility = Visibility.Collapsed;
 
@@ -37,6 +38,7 @@ namespace MathMenu.pages
 
         private void DiffUrav_Click(object sender, RoutedEventArgs e)
         {
+            ElementaryPanel.Visibility = Visibility.Collapsed;
             DigitPanel.Visibility = Visibility.Collapsed;
             NonlinearPanel.Visibility = Visibility.Collapsed;
 
@@ -50,12 +52,31 @@ namespace MathMenu.pages
 
         private void NonlinUrav_Click(object sender, RoutedEventArgs e)
         {
+            ElementaryPanel.Visibility = Visibility.Collapsed;
             DigitPanel.Visibility = Visibility.Collapsed;
             OdePanel.Visibility = Visibility.Collapsed;
 
             NonlinearPanel.Visibility = Visibility.Visible;
             NonlinearMethodBox.SelectedIndex = 0;
             HintLabel.Content = "выберите метод решения нелинейного уравнения";
+        }
+
+        private void ElementaryButton_Click(object sender, RoutedEventArgs e)
+        {
+            DigitPanel.Visibility = Visibility.Collapsed;
+            OdePanel.Visibility = Visibility.Collapsed;
+            NonlinearPanel.Visibility = Visibility.Collapsed;
+            ElementaryPanel.Visibility = Visibility.Visible;
+            ElementaryMethodBox.SelectedIndex = 0;
+            HintLabel.Content = "выберите метод вычисления элементарной функции";
+        }
+
+        private void ElementaryMethodBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (ElementaryMethodBox.SelectedIndex <= 0) return;
+            int method = ElementaryMethodBox.SelectedIndex - 1;
+            ElementaryMethodBox.SelectedIndex = 0;
+            NavigationService?.Navigate(new pages.ElementarySolve(method));
         }
 
         private void SlaeGauss_Click(object sender, RoutedEventArgs e)
