@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:MathMenu"
         mc:Ignorable="d"
-        Title="MathMenu" Height="760" Width="1150" MinHeight="650" MinWidth="1000"
+        Title="MathMenu 1.1 — ИВТ-1 — 25.12.2026" Height="760" Width="1150" MinHeight="650" MinWidth="1000"
         WindowStartupLocation="CenterScreen">
     <Grid Background="LightGray">
         
