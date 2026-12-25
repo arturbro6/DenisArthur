@@ -28,7 +28,7 @@ jobs:
         shell: pwsh
         run: |
           $solution = Join-Path $env:PROJECT_DIR 'MathMenu.sln'
-          msbuild $solution /restore /p:RestorePackagesConfig=true /p:Configuration=Release '/p:Platform=Any CPU' /m
+          msbuild $solution /restore /p:RestorePackagesConfig=true /p:Configuration=Release '/p:Platform=Any CPU' /p:PlatformTarget=x64 /p:Prefer32Bit=false /m
           if ($LASTEXITCODE -ne 0) { throw 'MSBuild failed' }
       - name: Package Windows application
         shell: pwsh
@@ -42,6 +42,16 @@ jobs:
           foreach ($item in @(@{ Package='SkiaSharp.NativeAssets.Win32.3.119.0'; Dll='libSkiaSharp.dll' }, @{ Package='HarfBuzzSharp.NativeAssets.Win32.8.3.1.1'; Dll='libHarfBuzzSharp.dll' })) {
             $native = Join-Path $packages ($item.Package + '/runtimes/win-x64/native/' + $item.Dll)
             if (Test-Path $native) { Copy-Item $native $stage -Force }
+          }
+          $exe = Join-Path $stage 'MathMenu.exe'
+          $process = Start-Process -FilePath $exe -WorkingDirectory $stage -PassThru
+          try {
+            Start-Sleep -Seconds 5
+            $process.Refresh()
+            if ($process.HasExited) { throw "MathMenu exited during startup: $($process.ExitCode)" }
+            Write-Host 'MathMenu startup smoke test passed'
+          } finally {
+            if (!$process.HasExited) { Stop-Process -Id $process.Id -Force }
           }
           Get-ChildItem $stage -Filter '*.pdb' -Recurse | Remove-Item -Force
           'Распакуйте весь архив и запустите MathMenu.exe. Требуется Windows 10/11 x64 с .NET Framework 4.7.2 или новее. DLL должны оставаться рядом с EXE.' | Set-Content (Join-Path $stage 'README.txt') -Encoding utf8
