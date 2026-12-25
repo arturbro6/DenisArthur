@@ -1,0 +1,250 @@
+<Page x:Class="GaussLab.Wpf.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Тема № 7">
+    <Page.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/MathMenu;component/GaussLab/Wpf/Theme/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Page.Resources>
+
+    <Grid Background="{StaticResource PageBrush}"
+          TextElement.FontFamily="Segoe UI"
+          TextElement.FontSize="14"
+          TextElement.Foreground="{StaticResource TextBrush}"
+          UseLayoutRounding="True"
+          SnapsToDevicePixels="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Шапка -->
+        <Border Grid.Row="0"
+                Background="{StaticResource HeaderBrush}"
+                BorderBrush="{StaticResource BorderBrush}"
+                BorderThickness="0,0,0,1"
+                Padding="30,18,30,14">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <StackPanel>
+                    <TextBlock Text="ВЫЧИСЛИТЕЛЬНАЯ МАТЕМАТИКА · ТЕМА № 7"
+                               Style="{StaticResource Caption}"
+                               FontSize="12"
+                               FontWeight="SemiBold" />
+                    <TextBlock Text="Решение систем линейных алгебраических уравнений"
+                               Style="{StaticResource PageTitle}"
+                               FontSize="27"
+                               Margin="0,4,0,0" />
+                    <TextBlock Text="Лабораторная работа: метод Гаусса, оптимальное исключение, метод Гаусса–Жордана"
+                               Style="{StaticResource PageSubtitle}"
+                               FontSize="14" />
+                </StackPanel>
+
+                <Button Grid.Column="1"
+                        Content="←  В меню"
+                        AutomationProperties.Name="Вернуться в математическое меню"
+                        Style="{StaticResource SmallButton}"
+                        Click="OnBackToMenu"
+                        VerticalAlignment="Center"
+                        Margin="18,0,0,0" />
+            </Grid>
+        </Border>
+
+        
+        <ScrollViewer Grid.Row="1"
+                      VerticalScrollBarVisibility="Auto"
+                      Padding="30,18,30,16">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="24" />
+                    <ColumnDefinition Width="390" />
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Задания и разделы темы"
+                               Style="{StaticResource SectionTitle}"
+                               Margin="0,0,0,10" />
+
+                    <Button Style="{StaticResource NavButton}" AutomationProperties.Name="Задание 1" Click="OpenGauss">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="44" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Border Width="30" Height="30" Background="#D9D9D9"
+                                    BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                                    CornerRadius="15" VerticalAlignment="Top">
+                                <TextBlock Text="1" FontWeight="SemiBold"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            </Border>
+                            <StackPanel Grid.Column="1">
+                                <TextBlock Text="Задание 1. Метод Гаусса" FontWeight="SemiBold" FontSize="15" />
+                                <TextBlock Text="Последовательное исключение неизвестных по столбцам"
+                                           Style="{StaticResource Hint}" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </Grid>
+                    </Button>
+
+                    <Button Style="{StaticResource NavButton}" AutomationProperties.Name="Задание 2" Click="OpenOptimal">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="44" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Border Width="30" Height="30" Background="#D9D9D9"
+                                    BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                                    CornerRadius="15" VerticalAlignment="Top">
+                                <TextBlock Text="2" FontWeight="SemiBold"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            </Border>
+                            <StackPanel Grid.Column="1">
+                                <TextBlock Text="Задание 2. Оптимальное исключение" FontWeight="SemiBold" FontSize="15" />
+                                <TextBlock Text="Метод Гаусса без нормировки ведущей строки"
+                                           Style="{StaticResource Hint}" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </Grid>
+                    </Button>
+
+                    <Button Style="{StaticResource NavButton}" AutomationProperties.Name="Задание 3" Click="OpenJordan">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="44" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Border Width="30" Height="30" Background="#D9D9D9"
+                                    BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                                    CornerRadius="15" VerticalAlignment="Top">
+                                <TextBlock Text="3" FontWeight="SemiBold"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            </Border>
+                            <StackPanel Grid.Column="1">
+                                <TextBlock Text="Задание 3. Метод Гаусса–Жордана" FontWeight="SemiBold" FontSize="15" />
+                                <TextBlock Text="Приведение расширенной матрицы к диагональному виду"
+                                           Style="{StaticResource Hint}" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </Grid>
+                    </Button>
+
+                    <Button Style="{StaticResource NavButton}" AutomationProperties.Name="Выбор главного элемента" Click="OpenPivot">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="44" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Border Width="30" Height="30" Background="#D9D9D9"
+                                    BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                                    CornerRadius="15" VerticalAlignment="Top">
+                                <TextBlock Text="4" FontWeight="SemiBold"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            </Border>
+                            <StackPanel Grid.Column="1">
+                                <TextBlock Text="Дополнительно. Выбор главного элемента" FontWeight="SemiBold" FontSize="15" />
+                                <TextBlock Text="По столбцу, с перестановкой строк"
+                                           Style="{StaticResource Hint}" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </Grid>
+                    </Button>
+
+                    <Button Style="{StaticResource NavButton}" AutomationProperties.Name="Сравнение результатов" Click="OpenComparison">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="44" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Border Width="30" Height="30" Background="#D9D9D9"
+                                    BorderBrush="{StaticResource BorderBrush}" BorderThickness="1"
+                                    CornerRadius="15" VerticalAlignment="Top">
+                                <TextBlock Text="5" FontWeight="SemiBold"
+                                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+                            </Border>
+                            <StackPanel Grid.Column="1">
+                                <TextBlock Text="Сравнение результатов и выводы" FontWeight="SemiBold" FontSize="15" />
+                                <TextBlock Text="Контрольный пример, возмущение B, число обусловленности"
+                                           Style="{StaticResource Hint}" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </Grid>
+                    </Button>
+
+                    <Border Style="{StaticResource Card}" Margin="0,10,0,0" Padding="16,10">
+                        <StackPanel>
+                            <TextBlock Text="Порядок выполнения" Style="{StaticResource SectionTitle}" />
+                            <TextBlock TextWrapping="Wrap" Margin="0,4,0,0"
+                                       Text="1. Ввести матрицу A и столбец B или нажать «Контрольный пример»." />
+                            <TextBlock TextWrapping="Wrap" Margin="0,3,0,0"
+                                       Text="2. Нажать «Прямой ход», затем «Обратный ход»." />
+                            <TextBlock TextWrapping="Wrap" Margin="0,3,0,0"
+                                       Text="3. Повторить для заданий 2–3 и открыть «Сравнение»." />
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+
+                <StackPanel Grid.Column="2">
+                    <Border Style="{StaticResource Card}" Padding="16,14">
+                        <StackPanel>
+                            <TextBlock Text="Постановка задачи" Style="{StaticResource SectionTitle}" />
+                            <TextBlock TextWrapping="Wrap"
+                                       Margin="0,6,0,0"
+                                       Text="Решить систему A·X = B, где A — квадратная матрица n×n, B — столбец свободных членов, X — искомый столбец неизвестных." />
+                            <Border Background="{StaticResource CardAltBrush}"
+                                    BorderBrush="{StaticResource BorderBrush}"
+                                    BorderThickness="1"
+                                    CornerRadius="3"
+                                    Padding="12,8"
+                                    Margin="0,10,0,0"
+                                    HorizontalAlignment="Left">
+                                <TextBlock Text="A · X = B" FontFamily="Cambria Math" FontSize="19" />
+                            </Border>
+                            <TextBlock TextWrapping="Wrap"
+                                       Margin="0,10,0,0"
+                                       Text="Прямой и обратный ход выполняются по нажатию кнопки; печатаются промежуточные матрицы, корни и невязка." />
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource Card}" Margin="0,12,0,0" Padding="16,14">
+                        <StackPanel>
+                            <TextBlock Text="Контрольный пример" Style="{StaticResource SectionTitle}" />
+                            <TextBlock Text="Расширенная матрица [A|B]"
+                                       Style="{StaticResource Caption}" Margin="0,4,0,6" />
+                            <Border Background="{StaticResource OutputBrush}"
+                                    BorderBrush="{StaticResource BorderBrush}"
+                                    BorderThickness="1"
+                                    CornerRadius="3"
+                                    Padding="8">
+                                <TextBlock x:Name="ControlMatrix" Style="{StaticResource Mono}" FontSize="13" />
+                            </Border>
+                            <TextBlock Text="Точное решение: x = (1, 1, 1, 1)"
+                                       FontWeight="SemiBold"
+                                       Margin="0,8,0,0" />
+                            <TextBlock Style="{StaticResource Hint}" Margin="0,2,0,0"
+                                       Text="Используется во всех заданиях и в разделе сравнения." />
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Grid>
+        </ScrollViewer>
+
+        <!-- Подвал -->
+        <Border Grid.Row="2"
+                Background="{StaticResource HeaderBrush}"
+                BorderBrush="{StaticResource BorderBrush}"
+                BorderThickness="0,1,0,0"
+                Padding="30,8">
+            <Grid>
+                <TextBlock Text="Числа вводятся свободно: пробелы, запятые, переводы строк. Результаты печатаются в TextBlock с прокруткой."
+                           Style="{StaticResource Caption}" />
+                <TextBlock Text="Тема № 7 · Вычислительная математика"
+                           Style="{StaticResource Caption}"
+                           HorizontalAlignment="Right" />
+            </Grid>
+        </Border>
+    </Grid>
+</Page>

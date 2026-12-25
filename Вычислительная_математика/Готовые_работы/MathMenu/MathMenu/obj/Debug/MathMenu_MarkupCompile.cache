@@ -1,0 +1,20 @@
+﻿MathMenu
+
+
+winexe
+C#
+.cs
+C:\Users\malin\Desktop\учеба\2 курс\Выч. мат\MathMenu\MathMenu\obj\Debug\
+MathMenu
+none
+false
+DEBUG;TRACE
+C:\Users\malin\Desktop\учеба\2 курс\Выч. мат\MathMenu\MathMenu\App.xaml
+141490042591
+11694350337
+38-2111756675
+22-1065153005
+MainWindow.xaml;pages\DigitInter.xaml;pages\main.xaml;pages\OdeSolve.xaml;pages\NonlinearSolve.xaml;GaussLab\Wpf\Controls\PageHeader.xaml;GaussLab\Wpf\Controls\SolverPanel.xaml;GaussLab\Wpf\Pages\ComparisonPage.xaml;GaussLab\Wpf\Pages\GaussPage.xaml;GaussLab\Wpf\Pages\JordanPage.xaml;GaussLab\Wpf\Pages\MainPage.xaml;GaussLab\Wpf\Pages\OptimalPage.xaml;GaussLab\Wpf\Pages\PivotPage.xaml;GaussLab\Wpf\Theme\Styles.xaml;
+
+True
+

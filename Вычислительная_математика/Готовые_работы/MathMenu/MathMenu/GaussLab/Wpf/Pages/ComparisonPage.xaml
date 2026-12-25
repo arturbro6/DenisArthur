@@ -1,0 +1,93 @@
+<Page x:Class="GaussLab.Wpf.Pages.ComparisonPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:controls="clr-namespace:GaussLab.Wpf.Controls"
+      Title="Сравнение результатов">
+    <Page.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/MathMenu;component/GaussLab/Wpf/Theme/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Page.Resources>
+
+    <Grid Background="{StaticResource PageBrush}"
+          TextElement.FontFamily="Segoe UI"
+          TextElement.FontSize="14"
+          TextElement.Foreground="{StaticResource TextBrush}"
+          UseLayoutRounding="True"
+          SnapsToDevicePixels="True">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <controls:PageHeader Grid.Row="0"
+                             Title="Сравнение результатов и выводы"
+                             Subtitle="Контрольный пример, возмущение столбца B, число обусловленности" />
+
+        <Border Grid.Row="1"
+                Style="{StaticResource Card}"
+                Margin="20,12,20,0">
+            <DockPanel>
+                <StackPanel DockPanel.Dock="Right"
+                            Orientation="Horizontal"
+                            VerticalAlignment="Center"
+                            Margin="16,0,0,0">
+                    <Button Content="Выполнить сравнение"
+                            AutomationProperties.Name="Выполнить сравнение"
+                            Style="{StaticResource PrimaryButton}"
+                            Click="OnRun"
+                            Margin="0,0,8,0" />
+                    <Button Content="Сохранить…"
+                            AutomationProperties.Name="Сохранить отчёт"
+                            Style="{StaticResource SmallButton}"
+                            Click="OnSave"
+                            VerticalAlignment="Center" />
+                </StackPanel>
+
+                <StackPanel>
+                    <TextBlock Text="Что сравнивается" Style="{StaticResource SectionTitle}" />
+                    <TextBlock Style="{StaticResource Hint}" Margin="0,4,0,0"
+                               Text="Все четыре варианта метода на контрольном примере, затем — при возмущении правой части b(i) + δ для δ = 0,1; 0,001; 0,01. Для матрицы A вычисляется обратная матрица и число обусловленности cond∞(A)." />
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <Border Grid.Row="2"
+                Style="{StaticResource Card}"
+                Margin="20,12,20,18">
+            <DockPanel>
+                <TextBlock x:Name="ErrorText"
+                           DockPanel.Dock="Top"
+                           Style="{StaticResource ErrorText}"
+                           Margin="0,0,0,8" />
+
+                <Border Background="{StaticResource OutputBrush}"
+                        BorderBrush="{StaticResource BorderBrush}"
+                        BorderThickness="1"
+                        CornerRadius="3">
+                    <Grid>
+                        <ScrollViewer x:Name="OutputScroll"
+                                      HorizontalScrollBarVisibility="Auto"
+                                      VerticalScrollBarVisibility="Auto"
+                                      Padding="12">
+                            <TextBlock x:Name="OutputText" Style="{StaticResource Mono}" Text="" />
+                        </ScrollViewer>
+
+                        <TextBlock x:Name="PlaceholderText"
+                                   Text="Нажмите «Выполнить сравнение» — будет построена таблица результатов, рассчитано число обусловленности и сформулированы выводы."
+                                   Foreground="{StaticResource MutedBrush}"
+                                   FontSize="13"
+                                   TextWrapping="Wrap"
+                                   HorizontalAlignment="Center"
+                                   VerticalAlignment="Center"
+                                   Margin="24"
+                                   IsHitTestVisible="False" />
+                    </Grid>
+                </Border>
+            </DockPanel>
+        </Border>
+    </Grid>
+</Page>

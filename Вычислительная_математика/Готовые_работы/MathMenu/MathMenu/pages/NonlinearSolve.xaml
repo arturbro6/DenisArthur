@@ -1,0 +1,142 @@
+<Page x:Class="MathMenu.pages.NonlinearSolve"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:MathMenu.pages"
+      xmlns:controls="clr-namespace:MathMenu.controls"
+      mc:Ignorable="d"
+      d:DesignHeight="720" d:DesignWidth="1100"
+      Title="NonlinearSolve">
+
+    <Page.Resources>
+        <Style x:Key="GridHeader" TargetType="DataGridColumnHeader">
+            <Setter Property="Background" Value="#FFE8E8E8"/>
+            <Setter Property="BorderBrush" Value="#FFC0C0C0"/>
+            <Setter Property="BorderThickness" Value="0,0,1,1"/>
+            <Setter Property="Padding" Value="6,3"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+    </Page.Resources>
+
+    <Grid Background="LightGray">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="76"/>
+            <RowDefinition Height="300"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="320"/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Button Name="BackButt" Click="BackButt_Click" Grid.Column="0" Grid.Row="0" Height="24" Width="70"
+                HorizontalAlignment="Left" VerticalAlignment="Top" Content="назад" Margin="20,20,0,0"/>
+
+        <Label Name="L1" Grid.Row="0" Grid.Column="1" Grid.ColumnSpan="3"
+               HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="27"
+               Content="метод касательных (Ньютона)" />
+
+        <ScrollViewer Grid.Row="1" Grid.RowSpan="2" Grid.Column="0" VerticalScrollBarVisibility="Auto"
+                      KeyDown="Inputs_KeyDown" Margin="20,0,10,20">
+            <StackPanel>
+                <Label Content="уравнение:" Padding="0" FontSize="12"/>
+                <ComboBox Name="EquationBox" Height="28" SelectionChanged="EquationBox_SelectionChanged">
+                    <ComboBoxItem Name="ControlItem" Content="контрольный пример"/>
+                    <ComboBoxItem Name="IndividualItem" Content="индивидуальное задание"/>
+                </ComboBox>
+
+                <Border Background="#FFF7F7F7" BorderBrush="#FFB0B0B0" BorderThickness="1" Margin="0,8,0,6"
+                        Padding="6">
+                    <TextBlock Name="EquationText" FontSize="13" TextWrapping="Wrap" FontStyle="Italic"/>
+                </Border>
+
+                <Label Content="метод решения:" Padding="0" FontSize="12"/>
+                <ComboBox Name="MethodBox" Height="28" SelectionChanged="MethodBox_SelectionChanged">
+                    <ComboBoxItem Name="NewtonItem" Content="метод касательных (Ньютона)"/>
+                    <ComboBoxItem Name="BisectionItem" Content="метод дихотомии"/>
+                    <ComboBoxItem Name="ChordsItem" Content="метод хорд"/>
+                </ComboBox>
+
+                <Label Content="левый конец отрезка a:" Padding="0" FontSize="12" Margin="0,8,0,0"/>
+                <TextBox Name="ABox" Height="26"/>
+
+                <Label Content="правый конец отрезка b:" Padding="0" FontSize="12" Margin="0,6,0,0"/>
+                <TextBox Name="BBox" Height="26"/>
+
+                <Label Content="точность eps:" Padding="0" FontSize="12" Margin="0,6,0,0"/>
+                <TextBox Name="EpsBox" Height="26"/>
+
+                <Label Name="StartLabel" Content="начальное приближение x₀:" Padding="0" FontSize="12" Margin="0,8,0,0"
+                       Visibility="Collapsed"/>
+                <ComboBox Name="StartBox" Height="28" Visibility="Collapsed"
+                          SelectionChanged="StartBox_SelectionChanged">
+                    <ComboBoxItem Name="StartAItem" Content="левый конец a"/>
+                    <ComboBoxItem Name="StartBItem" Content="правый конец b"/>
+                    <ComboBoxItem Name="StartBothItem" Content="оба конца (сравнить)"/>
+                </ComboBox>
+
+                <Label Content="шаг отделения корней h:" Padding="0" FontSize="12" Margin="0,10,0,0"/>
+                <TextBox Name="HBox" Height="26"/>
+
+                <Button Name="SeparateButt" Content="отделить корни" Height="28" Margin="0,6,0,0"
+                        Click="SeparateButt_Click"/>
+
+                <Label Name="IsolationLabel" Content="интервал изоляции (из модуля):" Padding="0" FontSize="12"
+                       Margin="0,6,0,0" Visibility="Collapsed"/>
+                <ComboBox Name="IsolationBox" Height="28" Visibility="Collapsed"
+                          SelectionChanged="IsolationBox_SelectionChanged"/>
+
+                <Button Name="CalcButt" Content="вычислить" Height="32" Margin="0,16,0,0" Click="CalcButt_Click"/>
+                <Button Name="ResetButt" Content="данные по заданию" Height="26" Margin="0,6,0,0"
+                        FontSize="12" Click="ResetButt_Click"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Border Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3" Margin="0,0,20,10"
+                Background="White" BorderBrush="#FFA8A8A8" BorderThickness="1" SizeChanged="PlotArea_SizeChanged">
+            <Image Name="PlotImage" Stretch="Fill" RenderOptions.BitmapScalingMode="HighQuality"/>
+        </Border>
+
+        <Grid Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="3" Margin="0,0,20,20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+
+            <Label Name="ResultLabel" Grid.Row="0" Content="x = —" FontSize="20" Padding="0"/>
+
+            <TextBlock Name="InfoLabel" Grid.Row="1" FontSize="12" Margin="0,0,0,4"
+                       TextWrapping="Wrap" Foreground="#FF4A4A4A"/>
+
+            <TabControl Grid.Row="2" FontSize="12">
+                <TabItem Header="Таблица итераций">
+                    <DataGrid Name="MainGrid" AutoGenerateColumns="True" IsReadOnly="True"
+                              CanUserAddRows="False" CanUserDeleteRows="False" HeadersVisibility="Column"
+                              GridLinesVisibility="Horizontal" Background="White" RowBackground="White"
+                              AlternatingRowBackground="#FFF2F2F2" FontSize="12" ColumnWidth="auto" RowHeight="22"
+                              ColumnHeaderStyle="{StaticResource GridHeader}"/>
+                </TabItem>
+                <TabItem Header="Отделение корней">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto"/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+                        <TextBlock Grid.Row="0" Name="SepInfo" Margin="4,4,4,6" FontSize="12" TextWrapping="Wrap"
+                                   Foreground="#FF4A4A4A"
+                                   Text="Модуль отделяет корни на отрезке [a; b] табулированием с шагом h: выбираются частичные отрезки, где f(a)·f(b) &lt; 0 и функция монотонна."/>
+                        <DataGrid Grid.Row="1" Name="SepGrid" AutoGenerateColumns="True" IsReadOnly="True"
+                                  CanUserAddRows="False" CanUserDeleteRows="False" HeadersVisibility="Column"
+                                  GridLinesVisibility="Horizontal" Background="White" RowBackground="White"
+                                  AlternatingRowBackground="#FFF2F2F2" FontSize="12" ColumnWidth="auto" RowHeight="22"
+                                  ColumnHeaderStyle="{StaticResource GridHeader}"/>
+                    </Grid>
+                </TabItem>
+            </TabControl>
+        </Grid>
+    </Grid>
+</Page>

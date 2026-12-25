@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|c:\\users\\den\\desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\mathmenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\pages\\nonlinearsolve.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\pages\\nonlinearsolve.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|c:\\users\\den\\desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\mathmenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\pages\\nonlinearsolve.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\pages\\nonlinearsolve.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|c:\\users\\den\\desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\mathmenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\pages\\main.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\pages\\main.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\controls\\gridbinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\controls\\gridbinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\pages\\main.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\pages\\main.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\controls\\plotcanvas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\controls\\plotcanvas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\pages\\digitinter.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\pages\\digitinter.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\pages\\odesolve.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\pages\\odesolve.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\pages\\odesolve.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\pages\\odesolve.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\pages\\digitinter.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\pages\\digitinter.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\mathmenu\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8601502E-F361-4281-AFC6-9C800364F89C}|MathMenu\\MathMenu.csproj|solutionrelative:mathmenu\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NonlinearSolve.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\NonlinearSolve.xaml.cs",
+              "RelativeDocumentMoniker": "MathMenu\\pages\\NonlinearSolve.xaml.cs",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\NonlinearSolve.xaml.cs",
+              "RelativeToolTip": "MathMenu\\pages\\NonlinearSolve.xaml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T08:12:50.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NonlinearSolve.xaml",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\NonlinearSolve.xaml",
+              "RelativeDocumentMoniker": "MathMenu\\pages\\NonlinearSolve.xaml",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\NonlinearSolve.xaml",
+              "RelativeToolTip": "MathMenu\\pages\\NonlinearSolve.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-16T08:12:45.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DigitInter.xaml",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\DigitInter.xaml",
+              "RelativeDocumentMoniker": "MathMenu\\pages\\DigitInter.xaml",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\DigitInter.xaml",
+              "RelativeToolTip": "MathMenu\\pages\\DigitInter.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-07T09:17:45.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MathMenu\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\MainWindow.xaml",
+              "RelativeToolTip": "MathMenu\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-09-30T08:09:53.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OdeSolve.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\OdeSolve.xaml.cs",
+              "RelativeDocumentMoniker": "MathMenu\\pages\\OdeSolve.xaml.cs",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\OdeSolve.xaml.cs",
+              "RelativeToolTip": "MathMenu\\pages\\OdeSolve.xaml.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T09:04:18.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OdeSolve.xaml",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\OdeSolve.xaml",
+              "RelativeDocumentMoniker": "MathMenu\\pages\\OdeSolve.xaml",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\OdeSolve.xaml",
+              "RelativeToolTip": "MathMenu\\pages\\OdeSolve.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-18T09:01:36.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.xaml",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\main.xaml",
+              "RelativeDocumentMoniker": "MathMenu\\pages\\main.xaml",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\main.xaml",
+              "RelativeToolTip": "MathMenu\\pages\\main.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-18T06:12:32.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GridBinder.cs",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\controls\\GridBinder.cs",
+              "RelativeDocumentMoniker": "MathMenu\\controls\\GridBinder.cs",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\controls\\GridBinder.cs",
+              "RelativeToolTip": "MathMenu\\controls\\GridBinder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T07:07:51.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlotCanvas.cs",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\controls\\PlotCanvas.cs",
+              "RelativeDocumentMoniker": "MathMenu\\controls\\PlotCanvas.cs",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\controls\\PlotCanvas.cs",
+              "RelativeToolTip": "MathMenu\\controls\\PlotCanvas.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T09:01:11.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "main.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\main.xaml.cs",
+              "RelativeDocumentMoniker": "MathMenu\\pages\\main.xaml.cs",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\main.xaml.cs",
+              "RelativeToolTip": "MathMenu\\pages\\main.xaml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA1wDoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T06:17:24.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DigitInter.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\DigitInter.xaml.cs",
+              "RelativeDocumentMoniker": "MathMenu\\pages\\DigitInter.xaml.cs",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\pages\\DigitInter.xaml.cs",
+              "RelativeToolTip": "MathMenu\\pages\\DigitInter.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAzwDQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T09:35:11.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MathMenu\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DEN\\Desktop\\\u043F\u0430\u043A\u0435\u0442\u044B\\MathMenu \u2014 \u043A\u043E\u043F\u0438\u044F\\MathMenu\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MathMenu\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T08:09:48.401Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
