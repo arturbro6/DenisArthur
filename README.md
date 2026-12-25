@@ -1,8 +1,12 @@
 # Учебные работы
 
-## MathMenu — актуальная версия 1.1 (25.12.2026)
+## MathMenu 1.1 — Windows
 
-**[Скачать MathMenu.zip](https://github.com/arturbro6/DenisArthur/raw/refs/heads/main/MathMenu.zip)** — единый архив с исходным проектом и запуском для Windows. Распакуйте полностью и запустите `Start-MathMenu.cmd` (нужен Visual Studio 2022 с нагрузкой «Разработка классических приложений .NET» и .NET Framework 4.7.2 targeting pack). Для ручной сборки откройте `MathMenu.sln`. В окне новой версии указано `MathMenu 1.1`, в меню есть кнопка «Элементарные функции».
+**[Скачать готовую программу для Windows](https://github.com/arturbro6/DenisArthur/releases/tag/mathmenu-v1.1)** — в релизе скачайте `MathMenu-Windows.zip`, распакуйте весь архив и запустите `MathMenu.exe`. Visual Studio не требуется. Нужен Windows 10/11 x64 с .NET Framework 4.7.2 или новее. DLL оставьте рядом с EXE.
+
+[Статус автоматической сборки](https://github.com/arturbro6/DenisArthur/actions/workflows/mathmenu-windows.yml) — релиз обновляется после успешной сборки `main`.
+
+[Скачать исходный проект (ZIP)](https://github.com/arturbro6/DenisArthur/raw/refs/heads/main/MathMenu.zip) — только для разработки в Visual Studio.
 
 [Исходный проект MathMenu](Вычислительная_математика/Готовые_работы/MathMenu/)
 
